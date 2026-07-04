@@ -1,0 +1,32 @@
+/* Give chat messages a modern, glassmorphism card appearance */
+[data-testid="stChatMessage"] {
+    background-color: rgba(30, 35, 41, 0.4);
+    border-radius: 16px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Make the title pop with a gradient */
+h1 {
+    background: -webkit-linear-gradient(45deg, #58A6FF, #8A2BE2);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+/* Style the chat input box for a softer look */
+[data-testid="stChatInput"] {
+    border-radius: 24px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+}
+
+/* Subtle hover effect on the chat input */
+[data-testid="stChatInput"]:hover {
+    border-color: #58A6FF !important;
+    transition: 0.3s ease;
+}

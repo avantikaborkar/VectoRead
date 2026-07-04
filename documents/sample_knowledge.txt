@@ -1,0 +1,25 @@
+# Project Orion: Employee Handbook & Technical Guidelines
+**Last Updated:** July 2026
+
+## 1. Introduction to Project Orion
+Welcome to Project Orion, humanity's first deep-space habitation initiative. Our primary goal is the construction and maintenance of the "Helios-4" space station orbiting Mars. As an employee, your work directly contributes to the survival and comfort of our 500-person crew.
+
+## 2. Technical Systems & Maintenance
+The Helios-4 station relies on three core systems that must be monitored at all times:
+- **Aegis Shielding System:** Protects the station from solar radiation and micro-meteoroids. It runs on a dual-core fusion battery (Model X-90) that requires recalibration every 72 hours.
+- **Hydro-Recycler (The Oasis):** Recycles 98% of all water on the station. If the filtration efficiency drops below 92%, engineers must initiate a manual flush using override code "AQUA-77".
+- **Grav-Plates:** Artificial gravity is maintained at 0.8G to reduce strain on the station's hull while keeping the crew healthy. 
+
+## 3. Emergency Protocols
+In the event of a system failure, alarms will sound in different colors:
+- **Code Yellow:** Minor environmental fluctuation. Maintenance crews have 4 hours to resolve.
+- **Code Red:** Breach in the Aegis Shielding. All personnel must report to the central reinforced bunker (Deck 4) immediately.
+- **Code Blue:** Medical emergency. Only certified medical staff should respond.
+
+## 4. Phase 3 and Phase 5 Development Timeline
+Currently, we are in Phase 2 of construction.
+- **Phase 3 (Expected Q4 2026):** We will integrate the new Hydroponics Bay to begin growing our own food. This matches the "Self-Sustaining Agriculture" module listed in our vision statement.
+- **Phase 5 (Expected Q2 2028):** The station will detach from its temporary boosters and begin its permanent orbit pattern. This matches the "Orbital Independence" module.
+
+*Note: All employees are required to memorize the Aegis override codes and attend the zero-gravity safety briefing on the first Monday of every month.*
+
